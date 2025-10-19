@@ -1,0 +1,23 @@
+{
+  "name": "gemini-ai-api-project",
+  "version": "1.0.0",
+  "description": "RESTful API using Express and Google Gemini 2.5 Flash to handle text, image, document, and audio inputs.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
